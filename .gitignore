@@ -1,0 +1,18 @@
+# Secrets: never upload
+.env
+
+# Python clutter
+.venv/
+__pycache__/
+*.pyc
+
+# Big downloaded data (we keep the download script, not the data)
+data/raw/
+
+# Azure ML connection file (has your subscription ID)
+config.json
+.azureml/
+
+# Model files (they live in the Azure ML registry instead)
+*.pkl
+*.pt
